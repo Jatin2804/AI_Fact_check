@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-verified: #22c55e;
+  --color-inaccurate: #eab308;
+  --color-false: #ef4444;
+  --color-bg-dark: #0f172a;
+  --color-card-dark: #1e293b;
+}
+
+body {
+  @apply bg-slate-950 text-slate-50 antialiased;
+}
